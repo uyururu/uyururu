@@ -1,16 +1,13 @@
-## Hi there 👋
-
-<!--
-**uyururu/uyururu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hello guys 👋, I'm Leo 
+  💻 I'm currently self-learning progamming
+  🌱 I'm in the learning process and have basic knowlegde of PHP
+## Skills
+  -   PHP
+  -   HTML, CSS, JS
+## Project
+  🌐  Simple personal website
+## Target
+  -   Complete at least one full project independently
+  -   Gain solid knowledge of the GO progaming language
+## Contact
+  📫  Git-Hub: https://github.com/Huynh-Leo
